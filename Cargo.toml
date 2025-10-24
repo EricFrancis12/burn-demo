@@ -1,0 +1,9 @@
+[package]
+name = "burn_demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# CPU backend to avoid GPU shared memory limitations
+burn = { version = "~0.18", features = ["std", "tui", "train", "vision", "ndarray"], default-features = false }
+# burn = { version = "~0.18", features = ["std", "tui", "train", "vision", "wgpu", "fusion"], default-features = false }
